@@ -5,3 +5,5 @@
 4. uv remove package_name
 5. uv add --dev package_name
 6. .venv/Scripts/activate.ps1
+
+<img width="810" height="1005" alt="image" src="https://github.com/user-attachments/assets/5a356685-2a2d-485d-82fe-8ae06a34246f" />
